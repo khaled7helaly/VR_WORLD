@@ -93,14 +93,14 @@ let allproducts = document.querySelector(".card_s")
 const products = [
   {
     id: 1,
-    imgUrl: "/photos/VR Headset Pro.jpg",
+    imgUrl: "photos/VR Headset Pro.jpg",
     title: "VR Headset Pro",
     text: "Crystal view",
     price: "$299.99"
   },
   {
     id: 2,
-    imgUrl: "/photos/Wireless Controllers.jpg",
+    imgUrl: "photos/Wireless Controllers.jpg",
     title: "Wireless VR Controllers",
     text: "Smooth control",
     price: "$129.99"
@@ -109,7 +109,7 @@ const products = [
  
 
   id: 3,
-  imgUrl: "/photos/VR Drone.jpg",
+  imgUrl: "photos/VR Drone.jpg",
   title: "VR Drone",
   text: "Fly in VR",
   price: "$1,499.99"
@@ -117,7 +117,7 @@ const products = [
   },
   {
     id: 4,
-    imgUrl: "/photos/VR Gaming Chair.jpg",
+    imgUrl: "photos/VR Gaming Chair.jpg",
     title: "VR Gaming Chair",
     text: "360° rotation",
     price: "$499.99"
@@ -131,49 +131,49 @@ const products = [
   },
   {
     id: 6,
-    imgUrl: "/photos/Wireless VR Controller.jpg",
+    imgUrl: "photos/Wireless VR Controller.jpg",
     title: "VR Motion Mouse",
     text: "Move freely",
     price: "$299.99"
   },
   {
     id: 7,
-    imgUrl: "/photos/VR Camera.jpg",
+    imgUrl: "photos/VR Camera.jpg",
     title: "VR Camera 360",
     text: "Immersive shots",
     price: "$429.99"
   },
   {
     id: 8,
-    imgUrl: "/photos/VR Treadmill.jpg",
+    imgUrl: "photos/VR Treadmill.jpg",
     title: "VR Treadmill",
     text: "Run in VR",
     price: "$999.99"
   },
   {
     id: 9,
-    imgUrl: "/photos/VR Headphones.jpg",
+    imgUrl: "photos/VR Headphones.jpg",
     title: "VR Headphones",
     text: "3D sound",
     price: "$179.99"
   },
   {
   id: 10,
-  imgUrl: "/photos/VR Suit.jpg",
+  imgUrl: "photos/VR Suit.jpg",
   title: "VR Suit",
   text: "Full body tracking",
   price: "$1,299.99"
 },
 {
   id: 11,
-  imgUrl: "/photos/VR Projector.jpg",
+  imgUrl: "photos/VR Projector.jpg",
   title: "VR Projector",
   text: "Cinematic VR",
   price: "$699.99"
 },
 {
    id: 12,
-    imgUrl: "/photos/VR Gloves.jpg",
+    imgUrl: "photos/VR Gloves.jpg",
     title: "VR Gloves",
     text: "Full motion",
     price: "$199.99"
@@ -425,5 +425,6 @@ function opencart() {
     }
   }
 }
+
 
 /////////////////////////////////
